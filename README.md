@@ -1,2 +1,2 @@
 # human
-AI communication of human values, motivations and boundaries.
+Experimental AI context files communicating of human values, motivations and boundaries.
